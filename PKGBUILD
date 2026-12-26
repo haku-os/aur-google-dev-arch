@@ -1,7 +1,7 @@
 pkgname=google-dev
-pkgver=0.1.0
+pkgver=0.1.1
 pkgrel=1
-_commit='fd463446a0bc3225d671c1cab3ab0096c020a9b7'
+_commit='d81bfc7f58a10e936fb8233696b050c3fd5e5775'
 pkgdesc='Idempotent system setup and verified ADB media backup for the Google Dev suite'
 arch=('any')
 url='https://github.com/haku-os/aur-google-dev'
@@ -28,7 +28,7 @@ source=(
   "${pkgname}-${_commit}.tar.gz::${url}/archive/${_commit}.tar.gz"
 )
 sha256sums=(
-  'f676bd246280766d5be1587970a1cecaf38daa2ea7dde8573f4bd109d7f08d98'
+  'd7b1c42ab898220ab8ec6108abb1fcec6c1690d19b443b3689db48694ecb98fa'
 )
 
 package() {
