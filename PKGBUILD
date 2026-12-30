@@ -1,10 +1,10 @@
 pkgname=google-dev
 pkgver=0.1.1
-pkgrel=1
+pkgrel=2
 _commit='d81bfc7f58a10e936fb8233696b050c3fd5e5775'
 pkgdesc='Idempotent system setup and verified ADB media backup for the Google Dev suite'
 arch=('any')
-url='https://github.com/haku-os/aur-google-dev'
+url='https://github.com/robert-flo/aur-google-dev'
 license=('MIT')
 options=('!debug')
 depends=('bash' 'android-tools')
