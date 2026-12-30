@@ -1,7 +1,7 @@
 pkgname=google-dev
-pkgver=0.1.1
-pkgrel=2
-_commit='d81bfc7f58a10e936fb8233696b050c3fd5e5775'
+pkgver=0.1.2
+pkgrel=1
+_commit='7dd7400d35d1abd2263351e2fa80dcc263788489'
 pkgdesc='Idempotent system setup and verified ADB media backup for the Google Dev suite'
 arch=('any')
 url='https://github.com/robert-flo/aur-google-dev'
@@ -28,7 +28,7 @@ source=(
   "${pkgname}-${_commit}.tar.gz::${url}/archive/${_commit}.tar.gz"
 )
 sha256sums=(
-  'd7b1c42ab898220ab8ec6108abb1fcec6c1690d19b443b3689db48694ecb98fa'
+  '7ca04ac6f0d6cd09ec6c8ba5fdfb3ff24056238876736fab461806a2880538cc'
 )
 
 package() {

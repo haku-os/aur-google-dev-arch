@@ -1,7 +1,7 @@
 pkgbase = google-dev
 	pkgdesc = Idempotent system setup and verified ADB media backup for the Google Dev suite
-	pkgver = 0.1.1
-	pkgrel = 2
+	pkgver = 0.1.2
+	pkgrel = 1
 	url = https://github.com/robert-flo/aur-google-dev
 	arch = any
 	license = MIT
@@ -22,7 +22,7 @@ pkgbase = google-dev
 	optdepends = acl: ACLs por defecto en rf-android-backup open-perms
 	optdepends = python-pip: instalación del SDK Python google-antigravity
 	options = !debug
-	source = google-dev-d81bfc7f58a10e936fb8233696b050c3fd5e5775.tar.gz::https://github.com/robert-flo/aur-google-dev/archive/d81bfc7f58a10e936fb8233696b050c3fd5e5775.tar.gz
-	sha256sums = d7b1c42ab898220ab8ec6108abb1fcec6c1690d19b443b3689db48694ecb98fa
+	source = google-dev-7dd7400d35d1abd2263351e2fa80dcc263788489.tar.gz::https://github.com/robert-flo/aur-google-dev/archive/7dd7400d35d1abd2263351e2fa80dcc263788489.tar.gz
+	sha256sums = 7ca04ac6f0d6cd09ec6c8ba5fdfb3ff24056238876736fab461806a2880538cc
 
 pkgname = google-dev
